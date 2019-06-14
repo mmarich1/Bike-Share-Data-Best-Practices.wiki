@@ -5,10 +5,10 @@ Welcome to the Bike Share Data Best Practices wiki!
 
 As active cyclists and open data nurds, we want to ensure that NYC has the best possible bike share open data system. Use this wiki to aggregate bicycle open data best practices and bike share open data best practices.
 
-    1 - Document - Bike Share Open Data Desires and outline the type of data we want.
-    2 - Document - CitiBike NYC Tools and Apps - These are citizen built bike share data tools and official data endpoints.
-    3 - Research - Other Bike Share Data Systems and distill this info into Bike Share Open Data Desires
-    4 - Improve - Edit NYC's Bike Share Open Data Law
+1 - Document - Bike Share Open Data Desires and outline the type of data we want.
+2 - Document - CitiBike NYC Tools and Apps - These are citizen built bike share data tools and official data endpoints.
+3 - Research - Other Bike Share Data Systems and distill this info into Bike Share Open Data Desires
+4 - Improve - Edit NYC's Bike Share Open Data Law
 
 Events and connect
 
